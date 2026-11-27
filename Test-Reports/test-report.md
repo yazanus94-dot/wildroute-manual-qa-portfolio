@@ -15,7 +15,7 @@ See README.md.
 ## Test Environment
 
 - Operating System: Windows
-- Browsers: Google Chrome via Playwright/Chromium
+- Browser: Chromium via Playwright (interactive manual exploration, not automated assertions)
 - Viewports: 1366x900
 - Application URL: https://wildroute-bice.vercel.app/
 

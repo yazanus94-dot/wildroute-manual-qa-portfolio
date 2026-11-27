@@ -65,7 +65,7 @@ The following manual testing techniques are represented in the templates and str
 
 | Item | Details |
 | --- | --- |
-| Testing Method | Manual web testing using Playwright/Chromium |
+| Testing Method | Interactive manual browser testing using Playwright/Chromium (not an automated test suite) |
 | Operating System | Windows |
 | Browser | Chromium (Playwright) |
 | Viewport | 1366 x 900 |
