@@ -65,11 +65,12 @@ The following manual testing techniques are represented in the templates and str
 
 | Item | Details |
 | --- | --- |
-| Testing Method | Manual web testing |
+| Testing Method | Manual web testing using Playwright/Chromium |
 | Operating System | Windows |
-| Browsers | Google Chrome, Microsoft Edge |
-| Viewports | Desktop, tablet, mobile/responsive |
-| Evidence | Not yet collected |
+| Browser | Chromium (Playwright) |
+| Viewport | 1366 x 900 |
+| Application URL | https://wildroute-bice.vercel.app/ |
+| Evidence | Screenshots captured on 2026-11-28 |
 
 ## 7. Test Cases
 
@@ -114,7 +115,7 @@ A limited manual exploration was performed on 2026-11-28 using Chromium.
 - Failed: 2
 - Blocked: 0
 
-Failed cases relate to product and tour catalog loading states and require backend/data verification before being classified as defects.
+Failed cases relate to product and tour catalog loading states. These are recorded as failed test results because the expected catalog items were not visible during the observed session. They are not classified as confirmed application defects because the behavior may depend on backend data or asynchronous loading. Backend/data verification is required before defect classification.
 
 ## 10. Defect Classification
 
@@ -134,7 +135,13 @@ Failed cases relate to product and tour catalog loading states and require backe
 
 ## 11. Screenshots and Evidence
 
-Screenshots are not included. The `Screenshots/` folder contains a placeholder README explaining how evidence should be added after actual testing.
+Screenshots captured during the 2026-11-28 manual exploration session:
+
+- [home.png](Screenshots/home.png)
+- [products.png](Screenshots/products.png)
+- [tours.png](Screenshots/tours.png)
+- [about.png](Screenshots/about.png)
+- [admin.png](Screenshots/admin.png)
 
 ## 12. Skills Demonstrated
 
