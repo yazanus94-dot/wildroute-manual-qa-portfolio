@@ -1,5 +1,11 @@
 # Screenshots
 
-No screenshots are included yet.
+Screenshots captured during the 2026-11-28 manual exploration session:
 
-Add screenshots only after actual testing is performed. Ensure no personal information or unrelated content is visible.
+- `home.png`
+- `products.png`
+- `tours.png`
+- `about.png`
+- `admin.png`
+
+No personal information is visible in these screenshots. They show the public WildRoute application only.

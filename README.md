@@ -107,7 +107,14 @@ Each bug report includes:
 
 ## 9. Test Execution Summary
 
-No test execution has been performed yet. All execution fields are intentionally left blank or marked as pending. This repository provides templates only and does not represent completed testing.
+A limited manual exploration was performed on 2026-11-28 using Chromium.
+
+- Total test cases: 8
+- Passed: 6
+- Failed: 2
+- Blocked: 0
+
+Failed cases relate to product and tour catalog loading states and require backend/data verification before being classified as defects.
 
 ## 10. Defect Classification
 
