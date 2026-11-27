@@ -11,7 +11,7 @@ The repository is intended to demonstrate practical manual testing knowledge, do
 - **Application Name:** WildRoute
 - **Application Type:** Web application
 - **Reference URL:** https://wildroute-bice.vercel.app/
-- **Testing Type:** Manual testing (reference only)
+- **Testing Type:** Interactive manual browser testing using Playwright/Chromium (not a full automated test suite)
 
 The original application and any original test evidence belong to their respective authors. This repository references the application for context only.
 
